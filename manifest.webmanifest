@@ -1,6 +1,6 @@
 {
-  "name": "Scheda Massa",
-  "short_name": "Scheda",
+  "name": "Upper Lower",
+  "short_name": "Upper Lower",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
